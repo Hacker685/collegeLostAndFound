@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>Browse items · CampusFind</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/browse.css">
+</head>
+<body data-page="browse">
+<main id="content" class="container" tabindex="-1">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">A little help goes a long way</div>
+      <h1>Lost something?<br>Find your way <span class="accent">back to it.</span></h1>
+      <p>One campus community, one place for lost and found belongings. Search recent reports or post an item to help someone else.</p>
+      <div class="actions"><a class="btn" href="report.html">＋ Report an item</a><button class="btn secondary" id="focusSearch" type="button">Search listings ↓</button></div>
+    </div>
+    <div class="hero-art" id="heroArt"><div class="tag t1">✓ Community powered</div><div class="tag t2">✦ Items reunited</div></div>
+  </section>
+  <div class="stats">
+    <div class="stat"><span>Active reports</span><strong id="stOpen">–</strong><span>Items still looking for a match</span></div>
+    <div class="stat"><span>Found items</span><strong id="stFound">–</strong><span>Waiting to get back to owners</span></div>
+    <div class="stat"><span>Returned</span><strong id="stReturned">–</strong><span>Happy endings so far</span></div>
+  </div>
+  <div class="panel pdf-panel" id="pdfPanel" hidden>
+    <div><div class="eyebrow">For signed-in members</div><h2>Download items as PDF</h2>
+      <p class="muted">Save the listed items (with their photos) as a PDF. Pick a month and which items you want.</p></div>
+    <div class="pdf-controls">
+      <div class="field"><label for="pdfMonth">Listed month</label><select id="pdfMonth"><option value="">All months</option></select></div>
+      <div class="field"><label for="pdfFilter">Items</label><select id="pdfFilter"><option value="all">All items</option><option value="lost">Lost items</option><option value="found">Found items</option><option value="yet_to_be_found">Yet to be found</option></select></div>
+      <div class="field pdf-go"><button class="btn" id="pdfBtn" type="button">⬇ Download as PDF</button></div>
+    </div>
+    <p class="muted" id="pdfCount" aria-live="polite"></p>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">The community board</div><h2>Recent item reports</h2></div><a class="btn secondary" href="manage.html">Manage my posts →</a></div>
+  <div class="filters">
+    <input id="search" class="search" type="search" maxlength="60" placeholder="Search item, place, category…" aria-label="Search reports">
+    <select id="filter" class="search filter-select" aria-label="Filter by type or status"><option value="All">All reports</option><option>Lost</option><option>Found</option><option>Returned</option></select>
+    <select id="category" class="search filter-select" aria-label="Filter by category"><option value="All">All categories</option><option>Accessories</option><option>Electronics</option><option>Books &amp; Notes</option><option>Stationery</option><option>Keys</option><option>Clothing</option><option>Other</option></select>
+    <button class="btn secondary small" id="clearFilters" type="button" hidden>Clear filters</button>
+  </div>
+  <p class="form-error" id="filterMsg" role="alert"></p>
+  <div class="items" id="items" aria-live="polite"></div>
+  <div class="load-more"><p class="muted" id="count"></p><button class="btn secondary" id="loadMore" type="button" hidden>Load more</button></div>
+</main>
+<dialog id="contactDialog">
+  <form id="contactForm">
+    <div class="eyebrow">Get in touch</div><h2 id="dialogTitle">Item</h2>
+    <p class="muted">Your message goes to the person who posted this report. Keep meetups in a public campus location.</p>
+    <div class="field"><label for="contactMsg">Message</label><textarea id="contactMsg" maxlength="300" required minlength="5" placeholder="Describe a detail that proves it's yours, or where you found it…"></textarea></div>
+    <p class="form-error" id="contactError" role="alert"></p>
+    <button class="btn" type="submit">Send message</button> <button class="btn secondary" type="button" id="cancelContact">Cancel</button>
+  </form>
+</dialog>
+<script src="js/common.js"></script>
+<script src="js/browse-art.js"></script>
+<script src="js/browse.js"></script>
+</body>
+</html>

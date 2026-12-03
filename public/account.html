@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>My account · CampusFind</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body data-page="account">
+<main id="content" class="container" tabindex="-1">
+  <div class="page-title"><div class="eyebrow">Your profile</div><h1>My account</h1>
+    <p>Check your details and change your password. Changing it signs you out on your other devices.</p></div>
+  <div class="two-col">
+    <div class="panel"><h2>Details</h2>
+      <p class="muted">Name</p><p><b id="accName">–</b></p>
+      <p class="muted">Email</p><p><b id="accEmail">–</b></p>
+      <p class="muted">Role</p><p><b id="accRole">–</b></p></div>
+    <form class="form-card" id="pwForm" novalidate>
+      <h2>Change password</h2>
+      <div class="field"><label for="curPw">Current password</label><input id="curPw" type="password" autocomplete="current-password" required></div>
+      <div class="field"><label for="newPw">New password <span class="muted">(8+ characters, with a letter and a number)</span></label><input id="newPw" type="password" autocomplete="new-password" required minlength="8"></div>
+      <div class="field"><label for="newPw2">Confirm new password</label><input id="newPw2" type="password" autocomplete="new-password" required></div>
+      <p class="form-error" id="pwError" role="alert"></p>
+      <button class="btn" type="submit" id="pwBtn">Update password</button>
+    </form>
+  </div>
+</main>
+<script src="js/common.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

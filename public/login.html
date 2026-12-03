@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>Sign in · College Lost and Found</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body data-page="login">
+<main id="content" class="container" tabindex="-1">
+  <div class="login-layout">
+    <aside class="login-side">
+      <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
+      <div class="side-top">
+        <div class="logo-card"><img src="img/logo.svg" alt="College Lost and Found logo" width="300" height="192"></div>
+        <h2>Good things find their way back.</h2>
+        <p>Help your college lose less and reconnect more. Every small report can make someone's day.</p>
+      </div>
+      <ul class="perks">
+        <li><span>🔎</span> Search lost and found reports</li>
+        <li><span>💬</span> Message the person who posted</li>
+        <li><span>✅</span> Mark items as returned</li>
+      </ul>
+    </aside>
+    <section class="login-form">
+      <div class="eyebrow">College Lost and Found</div>
+      <div class="tabs" role="tablist"><button type="button" role="tab" id="tabLogin" aria-selected="true">Sign in</button><button type="button" role="tab" id="tabRegister" aria-selected="false">Create account</button></div>
+      <form id="loginForm" novalidate>
+        <h2>Welcome back</h2>
+        <p class="sub">Sign in to report, search and manage items.</p>
+        <div class="field"><label for="loginEmail">College email</label><input id="loginEmail" type="email" autocomplete="username" required placeholder="you@nielsbrock.dk"></div>
+        <div class="field"><label for="loginPassword">Password</label><div class="pw"><input id="loginPassword" type="password" autocomplete="current-password" required><button type="button" class="eye" data-for="loginPassword" aria-label="Show password">Show</button></div></div>
+        <p class="notice" id="loginInfo" role="status" hidden></p>
+        <p class="form-error" id="loginError" role="alert"></p>
+        <button class="btn wide" type="submit">Sign in →</button>
+        <div class="notice">Demo account: <b>maya@nielsbrock.dk</b> / <b>campus123</b><br>Admin: <b>admin@nielsbrock.dk</b> / <b>admin12345</b></div>
+      </form>
+      <form id="registerForm" hidden novalidate>
+        <h2>Create your account</h2>
+        <p class="sub">It only takes a minute. An admin reviews every new account before you can sign in.</p>
+        <div class="field"><label for="regName">Your name</label><input id="regName" autocomplete="name" required minlength="2" maxlength="50"></div>
+        <div class="field"><label for="regEmail">College email <span class="muted">(must end in @nielsbrock.dk)</span></label><input id="regEmail" type="email" autocomplete="email" required placeholder="you@nielsbrock.dk"></div>
+        <div class="field"><label for="regPassword">Password <span class="muted">(8+ characters, with a letter and a number)</span></label><div class="pw"><input id="regPassword" type="password" autocomplete="new-password" required minlength="8"><button type="button" class="eye" data-for="regPassword" aria-label="Show password">Show</button></div>
+          <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="meter-label muted" id="meterLabel">Use 8+ characters with a letter and a number (capital letter and symbol make it stronger).</span></div>
+        <div class="field"><label for="regConfirm">Confirm password</label><input id="regConfirm" type="password" autocomplete="new-password" required></div>
+        <p class="form-error" id="registerError" role="alert"></p>
+        <button class="btn wide" type="submit">Create account →</button>
+      </form>
+    </section>
+  </div>
+</main>
+<script src="js/common.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

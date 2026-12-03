@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>Report an item · CampusFind</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/report.css">
+</head>
+<body data-page="report">
+<main id="content" class="container" tabindex="-1">
+  <div class="page-title"><div class="eyebrow">Help it find its way home</div><h1 id="pageHeading">Report an item</h1>
+    <p>Share the key details. A clear description and location make it easier for someone to recognise their belongings.</p></div>
+  <div class="two-col">
+    <div class="panel"><h2>Quick tips for a useful report</h2><p class="muted">A few details can make all the difference.</p>
+      <div class="notice">📍 <b>Be specific about the place.</b><br>For example: “second floor, near the window seats.”</div>
+      <div class="notice">🔎 <b>Keep one detail private.</b><br>For valuable items, save a unique identifying detail to verify ownership.</div>
+      <div class="notice">🤝 <b>Keep meetups safe.</b><br>Arrange returns in a public campus location.</div></div>
+    <form class="form-card" id="reportForm" novalidate>
+      <h2>Item details</h2>
+      <div class="field"><label for="type">I want to report</label><select id="type"><option>Lost</option><option>Found</option></select></div>
+      <div class="field"><label for="title">Item name *</label><input id="title" required minlength="2" maxlength="60" placeholder="e.g. Blue water bottle"></div>
+      <div class="field"><label for="category">Category *</label><select id="category"><option>Accessories</option><option>Electronics</option><option>Books &amp; Notes</option><option>Stationery</option><option>Keys</option><option>Clothing</option><option>Other</option></select></div>
+      <div class="field"><label for="description">Description * <span class="muted">(10–300 characters)</span></label><textarea id="description" required minlength="10" maxlength="300" placeholder="Colour, brand, distinctive features…"></textarea></div>
+      <div class="field"><label for="location">Where was it lost or found? *</label><input id="location" required minlength="2" maxlength="60" placeholder="e.g. Main Library, floor 2"></div>
+      <div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
+      <div class="field"><label for="addPhoto">Photo <span class="muted">(optional - you can resize and crop it to the frame used on the Browse page)</span></label>
+        <div class="photo-box" id="photoBox"><img id="photoPreview" alt="Preview of the photo you added" hidden><span class="muted" id="photoEmpty">No photo added yet</span></div>
+        <div class="actions photo-actions"><button class="btn secondary small" type="button" id="addPhoto">📷 Add photo</button><button class="btn secondary small" type="button" id="adjustPhoto" hidden>✂ Resize / crop</button><button class="btn danger small" type="button" id="removePhoto" hidden>Remove photo</button></div>
+        <p class="form-error" id="photoError" role="alert"></p></div>
+      <p class="form-error" id="formError" role="alert"></p>
+      <button class="btn" type="submit" id="saveBtn">Submit report →</button> <a class="btn secondary" href="browse.html">Cancel</a>
+    </form>
+  </div>
+</main>
+<dialog id="photoDialog" aria-labelledby="photoDialogTitle">
+  <div id="consentView">
+    <div class="eyebrow">Before you add a photo</div><h2 id="photoDialogTitle">Allow access?</h2>
+    <p class="muted">CampusFind only uses what you allow, and only for this one photo:</p>
+    <ul class="perm-list">
+      <li>📷 <span><b>Camera</b> – used only if you press “Allow camera”. Your browser will ask you to confirm, and the camera switches off again as soon as the picture is taken or this window is closed.</span></li>
+      <li>📁 <span><b>Files</b> – you choose one image yourself. CampusFind cannot see any of your other files.</span></li>
+      <li>🔒 <span>The photo is uploaded only when you press “Submit report”. An admin checks every photo before it is shown, and location data stored inside photos is removed.</span></li>
+    </ul>
+    <p class="muted" id="permState" aria-live="polite"></p>
+    <p class="form-error" id="consentMsg" role="alert"></p>
+    <div class="actions"><button class="btn" type="button" id="allowCamera">📷 Allow camera &amp; take photo</button><button class="btn secondary" type="button" id="allowFile">📁 Choose a file…</button><button class="btn secondary" type="button" data-close>Cancel</button></div>
+  </div>
+  <div id="editView" hidden>
+    <div class="eyebrow">Resize your photo</div><h2>Fit it to the frame</h2>
+    <p class="muted">This frame is exactly how the photo will look on the Browse page. Drag the picture to move it and use the slider to zoom.</p>
+    <canvas id="cropCanvas" width="1024" height="768" tabindex="0" aria-label="Photo frame. Drag, or use the arrow keys to move and plus and minus to zoom."></canvas>
+    <div class="zoom-row"><label for="zoom">Zoom</label><input id="zoom" type="range" min="50" max="300" value="100" step="1"><output id="zoomOut" for="zoom">100%</output></div>
+    <p class="form-error" id="editMsg" role="alert"></p>
+    <div class="actions"><button class="btn" type="button" id="usePhoto">✔ Use this photo</button><button class="btn secondary" type="button" id="fillFrame">Fill frame</button><button class="btn secondary" type="button" id="fitPhoto">Fit whole photo</button><button class="btn secondary" type="button" data-close>Cancel</button></div>
+  </div>
+  <div id="cameraView" hidden>
+    <div class="eyebrow">Camera</div><h2>Take a photo of the item</h2>
+    <video id="camVideo" playsinline muted></video>
+    <p class="form-error" id="camMsg" role="alert"></p>
+    <div class="actions"><button class="btn" type="button" id="snap">● Take photo</button><button class="btn secondary" type="button" data-close>Cancel</button></div>
+  </div>
+</dialog>
+<input type="file" id="photoFile" accept="image/*" hidden>
+<script src="js/common.js"></script>
+<script src="js/report.js"></script>
+</body>
+</html>

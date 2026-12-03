@@ -1,0 +1,9 @@
+/* ADMIN page styles only. */
+.tight{margin-top:0}.spaced{margin-top:22px}
+.filter-select{max-width:160px}
+.row-actions{display:flex;gap:6px;flex-wrap:wrap}
+.desc{max-width:340px;line-height:1.45}
+#tempBox code{background:#fff;border:1px solid var(--border);border-radius:8px;padding:3px 8px;font-size:14px;user-select:all}
+.log-item{border-bottom:1px solid var(--border);padding:9px 0;font-size:13px}.log-item:last-child{border:0}
+
+.thumb{width:64px;height:48px;border-radius:10px;object-fit:cover;vertical-align:middle;margin-right:10px;border:1px solid #dfe8df}

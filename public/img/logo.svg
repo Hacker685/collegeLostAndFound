@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="76 56 462 296" role="img" aria-label="Lost and Found">
+  <g id="cloud">
+    <circle cx="195" cy="150" r="70"/><circle cx="278" cy="128" r="52"/><circle cx="356" cy="108" r="42"/>
+    <circle cx="428" cy="112" r="48"/><circle cx="468" cy="150" r="46"/><circle cx="472" cy="190" r="42"/>
+    <circle cx="405" cy="225" r="55"/><circle cx="312" cy="245" r="62"/><circle cx="212" cy="228" r="58"/>
+    <circle cx="142" cy="208" r="44"/><circle cx="125" cy="172" r="34"/><circle cx="150" cy="168" r="44"/>
+    <circle cx="300" cy="180" r="100"/><circle cx="450" cy="188" r="52"/><circle cx="440" cy="150" r="50"/><circle cx="232" cy="302" r="21"/><circle cx="217" cy="322" r="13"/><circle cx="213" cy="332" r="6"/>
+  </g>
+  <g fill="#14130f" stroke="#14130f" stroke-width="12"><use href="#cloud"/></g>
+  <g fill="#235a4c"><use href="#cloud"/></g>
+  <g text-anchor="middle" fill="#eef1ed" font-family="'Arial Black','Impact','Segoe UI',Arial,sans-serif">
+    <text x="290" y="150" font-size="44" font-weight="900" letter-spacing="2">LOST</text>
+    <text x="292" y="192" font-size="28" font-style="italic" font-weight="400" font-family="'Palatino Linotype',Georgia,serif" fill="#d9e8e0">AND</text>
+    <text x="294" y="240" font-size="44" font-weight="900" letter-spacing="2">FOUND</text>
+  </g>
+</svg>

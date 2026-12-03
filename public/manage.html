@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>My reports · CampusFind</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/manage.css">
+</head>
+<body data-page="manage">
+<main id="content" class="container" tabindex="-1">
+  <div class="page-title"><div class="eyebrow">Your activity</div><h1>Manage reports</h1>
+    <p>Keep your posts up to date. Mark an item returned when it has made its way back to its owner. New and edited reports appear on the board once an admin approves them.</p></div>
+  <div class="stats">
+    <div class="stat"><span>Your reports</span><strong id="stTotal">–</strong><span>Lost and found posts</span></div>
+    <div class="stat"><span>Still open</span><strong id="stOpen">–</strong><span>Need an update</span></div>
+    <div class="stat"><span>Returned</span><strong id="stReturned">–</strong><span>Resolved reports</span></div>
+  </div>
+  <div class="panel"><div class="section-head tight"><h2>Your item posts</h2><a class="btn" href="report.html">＋ New report</a></div>
+    <div class="filters my-filters">
+      <input id="mySearch" class="search" type="search" maxlength="60" placeholder="Search your reports…" aria-label="Search your reports">
+      <select id="myType" class="search filter-select" aria-label="Filter by type"><option value="All">All types</option><option>Lost</option><option>Found</option></select>
+      <select id="myCategory" class="search filter-select" aria-label="Filter by category"><option value="All">All categories</option><option>Accessories</option><option>Electronics</option><option>Books &amp; Notes</option><option>Stationery</option><option>Keys</option><option>Clothing</option><option>Other</option></select>
+      <select id="myStatus" class="search filter-select" aria-label="Filter by status"><option value="All">All statuses</option><option value="Open">Open</option><option value="Returned">Returned</option><option value="Pending">Awaiting approval</option><option value="Rejected">Rejected</option></select>
+      <button class="btn secondary small" id="myClear" type="button" hidden>Clear filters</button>
+    </div>
+    <p class="muted" id="myCount" aria-live="polite"></p>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>Type</th><th>Location</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+  <div class="panel spaced"><h2>Messages about your items</h2><div id="messages"></div></div>
+</main>
+<script src="js/common.js"></script>
+<script src="js/manage.js"></script>
+</body>
+</html>

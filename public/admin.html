@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#225b4c">
+  <title>Admin · CampusFind</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body data-page="admin">
+<main id="content" class="container" tabindex="-1">
+  <div class="page-title"><div class="eyebrow">Administration</div><h1>Approvals &amp; moderation</h1>
+    <p>Review new accounts and reports before they go live, remove inappropriate posts and help people who forgot their password.</p></div>
+  <div class="stats">
+    <div class="stat"><span>Accounts waiting</span><strong id="stUsers">–</strong><span>Need a decision</span></div>
+    <div class="stat"><span>Reports waiting</span><strong id="stItems">–</strong><span>Need a decision</span></div>
+    <div class="stat"><span>Approved members</span><strong id="stMembers">–</strong><span>Can sign in</span></div>
+  </div>
+  <div class="notice" id="tempBox" role="status" hidden></div>
+  <div class="panel"><div class="section-head tight"><h2>Account requests</h2>
+    <select id="userFilter" class="search filter-select" aria-label="Filter account requests"><option>Pending</option><option>Approved</option><option>Rejected</option></select></div>
+    <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Requested</th><th>Status</th><th>Actions</th></tr></thead><tbody id="userRows"></tbody></table></div></div>
+  <div class="panel spaced"><div class="section-head tight"><h2>Report requests</h2>
+    <select id="itemFilter" class="search filter-select" aria-label="Filter report requests"><option>Pending</option><option>Approved</option><option>Rejected</option></select></div>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>Details</th><th>Posted by</th><th>Status</th><th>Actions</th></tr></thead><tbody id="itemRows"></tbody></table></div></div>
+  <div class="panel spaced"><h2>Recent admin activity</h2><div id="audit"></div></div>
+</main>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

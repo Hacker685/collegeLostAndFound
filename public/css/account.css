@@ -1,0 +1,4 @@
+/* ACCOUNT page styles only. */
+.two-col{grid-template-columns:1fr 1fr}
+.panel p{margin:2px 0 14px}.panel p.muted{margin-bottom:0}
+@media(max-width:760px){.two-col{grid-template-columns:1fr}}

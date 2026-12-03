@@ -1,0 +1,12 @@
+/* PAGE 3 (My reports) - Member 3 styles only. */
+.tight{margin-top:0}.spaced{margin-top:22px}
+.msg-item{border-bottom:1px solid var(--border);padding:12px 0}.msg-item:last-child{border:0}.msg-item p{margin:6px 0 0;line-height:1.5}
+.row-actions{display:flex;gap:6px;flex-wrap:wrap}
+
+.thumb{width:48px;height:48px;border-radius:10px;object-fit:cover;vertical-align:middle;margin-right:10px;border:1px solid #dfe8df}
+
+.my-filters{margin:4px 0 10px}
+#myCount{margin:0 0 10px}
+.thumb{width:64px;height:48px}
+
+.my-filters .search{flex:1 1 200px}.my-filters .filter-select{flex:0 1 165px;max-width:165px}
